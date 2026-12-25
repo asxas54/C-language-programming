@@ -1,0 +1,38 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\24409\\Desktop\\C-language-programming\\Ch1.4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{49296322-17C5-4BC8-966B-D2E8D9522008}|Ch1.4\\Ch1.4.vcxproj|C:\\Users\\24409\\Desktop\\C-language-programming\\Ch1.4\\Ch1.4\\eg1.3.2.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{49296322-17C5-4BC8-966B-D2E8D9522008}|Ch1.4\\Ch1.4.vcxproj|solutionrelative:Ch1.4\\eg1.3.2.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "eg1.3.2.c",
+              "DocumentMoniker": "C:\\Users\\24409\\Desktop\\C-language-programming\\Ch1.4\\Ch1.4\\eg1.3.2.c",
+              "RelativeDocumentMoniker": "Ch1.4\\eg1.3.2.c",
+              "ToolTip": "C:\\Users\\24409\\Desktop\\C-language-programming\\Ch1.4\\Ch1.4\\eg1.3.2.c",
+              "RelativeToolTip": "Ch1.4\\eg1.3.2.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-12-24T09:51:20.922Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
