@@ -1,0 +1,5 @@
+﻿  eg3.2.c
+C:\Users\24409\Desktop\20261230\C-language-programming\Ch3.1\Ch3.1\eg3.2.c(6,13): warning C4305: “初始化”: 从“double”到“float”截断
+C:\Users\24409\Desktop\20261230\C-language-programming\Ch3.1\Ch3.1\eg3.2.c(6,26): warning C4305: “初始化”: 从“double”到“float”截断
+C:\Users\24409\Desktop\20261230\C-language-programming\Ch3.1\Ch3.1\eg3.2.c(6,39): warning C4305: “初始化”: 从“double”到“float”截断
+  Ch3.1.vcxproj -> C:\Users\24409\Desktop\20261230\C-language-programming\Ch3.1\x64\Debug\Ch3.1.exe
