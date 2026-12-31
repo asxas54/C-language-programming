@@ -1,0 +1,74 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\24409\\Desktop\\C-language-programming\\Ch3.2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{761D4D0F-0585-45CA-8A11-65BC621D23B8}|Ch3.2\\Ch3.2.vcxproj|C:\\Users\\24409\\Desktop\\C-language-programming\\Ch3.2\\Ch3.2\\3.2.3.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{761D4D0F-0585-45CA-8A11-65BC621D23B8}|Ch3.2\\Ch3.2.vcxproj|solutionrelative:Ch3.2\\3.2.3.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{761D4D0F-0585-45CA-8A11-65BC621D23B8}|Ch3.2\\Ch3.2.vcxproj|C:\\Users\\24409\\Desktop\\C-language-programming\\Ch3.2\\Ch3.2\\3.2.2.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{761D4D0F-0585-45CA-8A11-65BC621D23B8}|Ch3.2\\Ch3.2.vcxproj|solutionrelative:Ch3.2\\3.2.2.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{761D4D0F-0585-45CA-8A11-65BC621D23B8}|Ch3.2\\Ch3.2.vcxproj|C:\\Users\\24409\\Desktop\\C-language-programming\\Ch3.2\\Ch3.2\\3.2.1.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{761D4D0F-0585-45CA-8A11-65BC621D23B8}|Ch3.2\\Ch3.2.vcxproj|solutionrelative:Ch3.2\\3.2.1.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "3.2.3.c",
+              "DocumentMoniker": "C:\\Users\\24409\\Desktop\\C-language-programming\\Ch3.2\\Ch3.2\\3.2.3.c",
+              "RelativeDocumentMoniker": "Ch3.2\\3.2.3.c",
+              "ToolTip": "C:\\Users\\24409\\Desktop\\C-language-programming\\Ch3.2\\Ch3.2\\3.2.3.c",
+              "RelativeToolTip": "Ch3.2\\3.2.3.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-12-31T15:51:39.019Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "3.2.2.c",
+              "DocumentMoniker": "C:\\Users\\24409\\Desktop\\C-language-programming\\Ch3.2\\Ch3.2\\3.2.2.c",
+              "RelativeDocumentMoniker": "Ch3.2\\3.2.2.c",
+              "ToolTip": "C:\\Users\\24409\\Desktop\\C-language-programming\\Ch3.2\\Ch3.2\\3.2.2.c",
+              "RelativeToolTip": "Ch3.2\\3.2.2.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-12-31T11:09:38.87Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "3.2.1.c",
+              "DocumentMoniker": "C:\\Users\\24409\\Desktop\\C-language-programming\\Ch3.2\\Ch3.2\\3.2.1.c",
+              "RelativeDocumentMoniker": "Ch3.2\\3.2.1.c",
+              "ToolTip": "C:\\Users\\24409\\Desktop\\C-language-programming\\Ch3.2\\Ch3.2\\3.2.1.c",
+              "RelativeToolTip": "Ch3.2\\3.2.1.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-12-30T15:55:42.915Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
