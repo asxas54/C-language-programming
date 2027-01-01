@@ -1,0 +1,21 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\24409\\desktop\\c-language-programming\\ch3.4\\ch3.4\\eg3.4.c",
+        "ProvidedModule": "",
+        "Includes": [
+            "e:\\windows kits\\10\\include\\10.0.26100.0\\ucrt\\stdio.h",
+            "e:\\windows kits\\10\\include\\10.0.26100.0\\ucrt\\corecrt.h",
+            "e:\\program files\\microsoft visual studio\\18\\community\\vc\\tools\\msvc\\14.52.37025\\include\\vcruntime.h",
+            "e:\\program files\\microsoft visual studio\\18\\community\\vc\\tools\\msvc\\14.52.37025\\include\\sal.h",
+            "e:\\program files\\microsoft visual studio\\18\\community\\vc\\tools\\msvc\\14.52.37025\\include\\concurrencysal.h",
+            "e:\\program files\\microsoft visual studio\\18\\community\\vc\\tools\\msvc\\14.52.37025\\include\\vadefs.h",
+            "e:\\windows kits\\10\\include\\10.0.26100.0\\ucrt\\corecrt_wstdio.h",
+            "e:\\windows kits\\10\\include\\10.0.26100.0\\ucrt\\corecrt_stdio_config.h",
+            "e:\\windows kits\\10\\include\\10.0.26100.0\\ucrt\\math.h",
+            "e:\\windows kits\\10\\include\\10.0.26100.0\\ucrt\\corecrt_math.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

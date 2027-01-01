@@ -1,0 +1,56 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\24409\\Desktop\\C-language-programming\\Ch3.3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8FCE324A-9C78-4C48-A137-AD55D0CE62AC}|Ch3.3\\Ch3.3.vcxproj|C:\\Users\\24409\\Desktop\\C-language-programming\\Ch3.3\\Ch3.3\\eg3.3.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8FCE324A-9C78-4C48-A137-AD55D0CE62AC}|Ch3.3\\Ch3.3.vcxproj|solutionrelative:Ch3.3\\eg3.3.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FCE324A-9C78-4C48-A137-AD55D0CE62AC}|Ch3.3\\Ch3.3.vcxproj|C:\\Users\\24409\\Desktop\\C-language-programming\\Ch3.3\\Ch3.3\\3.3.5.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8FCE324A-9C78-4C48-A137-AD55D0CE62AC}|Ch3.3\\Ch3.3.vcxproj|solutionrelative:Ch3.3\\3.3.5.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "eg3.3.c",
+              "DocumentMoniker": "C:\\Users\\24409\\Desktop\\C-language-programming\\Ch3.3\\Ch3.3\\eg3.3.c",
+              "RelativeDocumentMoniker": "Ch3.3\\eg3.3.c",
+              "ToolTip": "C:\\Users\\24409\\Desktop\\C-language-programming\\Ch3.3\\Ch3.3\\eg3.3.c",
+              "RelativeToolTip": "Ch3.3\\eg3.3.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2027-01-01T11:27:07.093Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "3.3.5.c",
+              "DocumentMoniker": "C:\\Users\\24409\\Desktop\\C-language-programming\\Ch3.3\\Ch3.3\\3.3.5.c",
+              "RelativeDocumentMoniker": "Ch3.3\\3.3.5.c",
+              "ToolTip": "C:\\Users\\24409\\Desktop\\C-language-programming\\Ch3.3\\Ch3.3\\3.3.5.c",
+              "RelativeToolTip": "Ch3.3\\3.3.5.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2027-01-01T08:46:22.792Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
